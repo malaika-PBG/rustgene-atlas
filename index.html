@@ -177,7 +177,8 @@ function stats(){
  ${bars('By rust',count(g=>CAT[g.category]))}
  ${bars('By protein type',count(g=>PROTEIN[g.protein]||g.protein))}
  ${bars('By source species',count(g=>g.species))}
- ${bars('By validation',count(g=>VALID[g.validation]||'—'))}`;
+ ${bars('By validation',count(g=>VALID[g.validation]||'—'))}
+   ${bars('By lab attribution',count(g=>g.lab||'Not attributed'))}`;
 }
 function stacks(){
  app.innerHTML=`<h2 class="sec">Gene Stacks</h2>
@@ -197,7 +198,7 @@ function about(){
  <h3>Verification</h3>
  <p>Every record was checked against its cloning paper, and each gene also carries an independent second source published after its cloning (for example the cloned-gene tables of Frontiers in Plant Science 2020, Tong et al. 2024, or — for Sr6 — the second independent cloning team of 2025). Race lists show the isolates named in each cloning paper and its supplementary material; where part of a panel sits in supplementary files that could not be fully checked, the list shows every named isolate we could verify and may not be exhaustive.</p>
  <h3>Why these genes</h3>
- <p>The atlas is anchored on the KAUST Plant Science labs of Simon Krattinger and Brande Wulff, whose teams cloned Lr9, Sr43 and Sr62 — genes at the centre of current wheat rust research.</p>`;
+ <p>Several genes in this atlas were cloned by the labs of Simon Krattinger and Brande Wulff, whose work on kinase-fusion resistance genes (Lr9, Sr43, Sr62) anchors the collection.</p>`;
 }
 function refs(){
  const seen=new Map();
