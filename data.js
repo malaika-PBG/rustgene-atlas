@@ -461,7 +461,7 @@ const GENES = [
    "Puccinia triticina race 1-1 BBB (carries Avr1)"
   ],
   "panelStatus": "incomplete",
-  "panelNote": "Additional races are listed in the paper's supplementary material, which is not publicly accessible.",
+  "panelNote": "Additional isolates were tested; their names are in the full text, which is not publicly accessible.",
   "stage": "not_stated",
   "temperature": null,
   "resistanceType": "not_stated_in_paper",
